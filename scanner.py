@@ -3,7 +3,7 @@ import pyfiglet
 import argparse
 
 ascii_banner = pyfiglet.figlet_format("PORT SCANNER")
-#print(ascii_banner)
+print(ascii_banner)
 
 def scan_port(target, port):
     try:
