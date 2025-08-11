@@ -18,6 +18,7 @@ This project is designed to be **simple, fast, and easily customizable**.
 ```bash
 git clone https://github.com/your-username/simple-port-scanner.git
 cd simple-port-scanner
+```bash
 
 **(Optional) Create a virtual environment**
 - python3 -m venv venv
