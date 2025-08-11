@@ -33,7 +33,8 @@ This project is designed to be **simple, fast, and easily customizable**.
 - python3 scanner.py <target> [-p PORTS]
 
 Exemples
-- Scan the default range (ports 1–1024)
+
+Scan the default range (ports 1–1024)
 - python3 scanner.py 192.168.1.10
 
 Scan a custom range of ports
