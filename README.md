@@ -15,7 +15,7 @@ This project is designed to be **simple, fast, and easily customizable**.
 ## Installation
 
 **Clone the repository**
-'''bash
+```bash
 git clone https://github.com/your-username/simple-port-scanner.git
 cd simple-port-scanner
 
