@@ -15,8 +15,9 @@ This project is designed to be **simple, fast, and easily customizable**.
 ## Installation
 
 **Clone the repository**
-- git clone https://github.com/your-username/simple-port-scanner.git
-- cd simple-port-scanner
+```bash
+git clone https://github.com/your-username/simple-port-scanner.git
+cd simple-port-scanner
 
 **(Optional) Create a virtual environment**
 - python3 -m venv venv
