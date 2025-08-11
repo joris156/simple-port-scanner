@@ -14,16 +14,16 @@ This project is designed to be **simple, fast, and easily customizable**.
 
 ## Installation
 
-1. **Clone the repository**
+**Clone the repository**
 git clone https://github.com/your-username/simple-port-scanner.git
 cd simple-port-scanner
 
-2. **(Optional) Create a virtual environment**
+**(Optional) Create a virtual environment**
 python3 -m venv venv
 source venv/bin/activate   # On Linux / macOS
 venv\Scripts\activate      # On Windows
 
-3. Install dependencies
+**Install dependencies**
 pip install -r requirements.txt
 
 ---
@@ -33,11 +33,11 @@ pip install -r requirements.txt
 python3 scanner.py <target> [-p PORTS]
 
 Exemples
-# Scan the default range (ports 1–1024)
+Scan the default range (ports 1–1024)
 python3 scanner.py 192.168.1.10
 
-# Scan a custom range of ports
+Scan a custom range of ports
 python3 scanner.py scanme.nmap.org -p 20-80
 
-# Scan a single port
+Scan a single port
 python3 scanner.py scanme.nmap.org -p 443
